@@ -1,4 +1,4 @@
-How to choose the [best OBD2 scanner](https://www.bestscantool.net/)?
+# How to choose the [best OBD2 scanner](https://www.bestscantool.net/)?
 
 By now, you may already have some computer knowledge of OBD II and their functions. Now let us consider all the different taking into account, in the choice of computer OBD II.
 
